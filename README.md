@@ -1,4 +1,4 @@
-# Isaac Sim + ROS 2 Stack — white-crash
+# white-crash-sim: Isaac Sim + ROS 2 stack for white-crash
 
 Sim + training environment for **white-crash** (tracked skid-steer tank), built for
 the RSSC Clean-The-Room (Can-Do 2) contest. Not really about winning the contest — the
@@ -6,6 +6,12 @@ real goal is a reusable, photorealistic Isaac Sim setup that doubles as a base f
 future vision-based robots and a virtual-FPV environment for behavioral-cloning
 training. Longer term: RMA-style online system identification (motor strength,
 actuation lag, mass, floor friction) fed back into the policy at runtime.
+
+> This repo was named `can2` until December 2026. That name now belongs to a new
+> repo, [berickson/can2](https://github.com/berickson/can2), which holds the plans for
+> the March 13, 2027 contest entry. The contest robot is red-crash, so contest ROS code
+> lives in [berickson/red-crash](https://github.com/berickson/red-crash). This repo
+> stays the white-crash simulation and training environment.
 
 ## Architecture
 
